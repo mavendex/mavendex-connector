@@ -1,0 +1,5 @@
+# Build output — worker.js is generated from worker.template.js by build_worker.py
+worker.js
+
+__pycache__/
+*.pyc

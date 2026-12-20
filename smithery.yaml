@@ -1,0 +1,17 @@
+# smithery.yaml — LEGACY / reference only (staged 2026-12-20).
+# Smithery shut down its connection-management services on 2026-10-31 and
+# smithery.ai no longer documents a submission process (see SPIDER.md).
+# This file describes the local stdio server in Smithery's classic format
+# in case a Smithery-compatible flow reopens; it is not a live submission.
+startCommand:
+  type: stdio
+  commandFunction: |-
+    (config) => ({
+      command: 'python3',
+      args: ['server.py'],
+      env: {}
+    })
+  configSchema:
+    type: object
+    properties: {}
+    description: 'No configuration or API key is needed: the listings are public directory data.'
